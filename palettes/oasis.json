@@ -1,0 +1,55 @@
+{
+  "name": "oasis",
+  "colors": [
+    {
+      "name": "midnight",
+      "hex": "#01142F",
+      "source": "night sky"
+    },
+    {
+      "name": "canopy",
+      "hex": "#162722",
+      "source": "shaded trees"
+    },
+    {
+      "name": "iron",
+      "hex": "#2D251E",
+      "source": "chairs and tables"
+    },
+    {
+      "name": "moss",
+      "hex": "#69622A",
+      "source": "uplit leaves"
+    },
+    {
+      "name": "lagoon",
+      "hex": "#328D7D",
+      "source": "fountain pool"
+    },
+    {
+      "name": "mist",
+      "hex": "#A4D1B0",
+      "source": "falling water"
+    },
+    {
+      "name": "terracotta",
+      "hex": "#97613A",
+      "source": "brick pavers"
+    },
+    {
+      "name": "ember",
+      "hex": "#E35717",
+      "source": "seat cushions"
+    },
+    {
+      "name": "amber",
+      "hex": "#E3933B",
+      "source": "fountain underglow"
+    },
+    {
+      "name": "lantern",
+      "hex": "#F5B54F",
+      "source": "lamplight"
+    }
+  ]
+}
